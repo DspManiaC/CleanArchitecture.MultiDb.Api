@@ -1,0 +1,43 @@
+## --- 1. Build Results ---
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.pdb
+
+## --- 2. Visual Studio & VS Code ---
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## --- 3. User-Specific Configs & Secrets ---
+# CRITICAL: Keep your local DB passwords out of GitHub
+appsettings.Development.json
+appsettings.Local.json
+*.local.json
+
+## --- 4. OS Generated Files ---
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## --- 5. Logs & Test Results ---
+*.log
+TestResult.xml
+test-results/
+
+## --- 6. Dotnet & Dependency Caches ---
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## --- 7. Rider / JetBrains (Optional) ---
+.idea/
+*.sln.iml
